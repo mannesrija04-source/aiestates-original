@@ -1,0 +1,6 @@
+{
+  "name": "Property Decision Assistant",
+  "description": "An AI-powered real estate tool that helps you make informed property buying decisions using analytics, smart scores, comparisons, and an AI chat assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
